@@ -29,7 +29,7 @@ Sub Systems identified:
 
 |Threshing unit|Separating unit|Mobility unit|
 |---------------|--------------|-------------|
-|Material interaction|Specifications:1) Material:Threshed seeds.2)The threshed seeds along with chaff are sent for separation.|----|
+|Material interaction|Specifications:1) Material:Threshed seeds.       2)The threshed seeds along with chaff are sent for separation.|----|
 |Data interaction|Specifications:1)After grain is sensed both motors should turn on.|----|
 |Spatial interaction|Specifications:1) Degrees of freedom: 0  2) Seeds fall down under action of gravity.|Specifications:* 1) Degrees of freedom are 0.    2) Subsystems are connected to each other with no degrees of freedom.|
 
