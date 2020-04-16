@@ -29,25 +29,17 @@ Sub Systems identified:
 
 |Threshing unit|Separating unit|Mobility unit|
 |---------------|--------------|-------------|
-|Material interaction|Specifications: 1)Material:Threshed seeds 2) The threshed seeds along with chaff are sent for separation.|----|
+|Material interaction|Specifications: 1)Material:Threshed seeds        2) The threshed seeds along with chaff are sent for separation.|----|
 |Data interaction|Specifications:1) After grain is sensed both motors should turn on.|----|
-|Spatial interaction|Specifications:1) Degrees of freedom: 0 2) Seeds fall down under action of gravity.|Specifications:1) Degrees of freedom are 0.2) Subsystems are connected to each other with no degrees of freedom.|
+|Spatial interaction|Specifications:1) Degrees of freedom: 0           2) Seeds fall down under action of gravity.|Specifications:1) Degrees of freedom are 0.            2) Subsystems are connected to each other with no degrees of freedom.|
 
-Interface Performance Specifications (Separating unit):
+ ### Interface Performance Specifications (Separating unit):
 
-Separating unit 	Threshing unit	Mobility unit
-Material interaction	Specifications:
-1)Material:  Threshed seeds
-2) The threshed seeds along with chaff are sent for separation.	The separated seeds fall from separating unit into the base of mobility unit where they are collected.
-Data interaction	Specifications:
-1) After grain is sensed both motors should turn on.	
-
-                ----
-Spatial interaction	Specifications:
-1) Degrees of freedom: 0
-2) Seeds fall down under action of gravity.	Specifications:
-1)  Degrees of freedom:1  (1 for linear to and fro motion of perforated plate.)
-2) Sub systems are connected to each other with no other degrees of freedom apart from the mentioned.
+|Separating unit |Threshing unit|Mobility unit|
+|---|---|---|
+|Material interaction|Specifications:1)Material:  Threshed seeds 2) The threshed seeds along with chaff are sent for separation.|Specifications:The separated seeds fall from separating unit into the base of mobility unit where they are collected.|
+Data interaction|Specifications: 1) After grain is sensed both motors should turn on.|----|       
+Spatial interaction|Specifications:1) Degrees of freedom: 0  2) Seeds fall down under action of gravity.|Specifications:1)  Degrees of freedom:1  (1 for linear to and fro motion of perforated plate.)   2) Sub systems are connected to each other with no other degrees of freedom apart from the mentioned.|
 
 
 Interface Performance Specifications (Mobility unit):
